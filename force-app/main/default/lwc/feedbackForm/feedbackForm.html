@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Submit Feedback">
+        <lightning-input label="Enter your Email" type=email name="email" value={feedback.email} onchange={handleChange}></lightning-input>
+
+        <lightning-combobox 
+            label="Product" 
+            name="productId" 
+            options={products} 
+            value={feedback.productId}
+            onchange={handleChange}>
+        </lightning-combobox>
+
+        <lightning-textarea label="Comments" name="comments" value={feedback.comments}  onchange={handleChange}></lightning-textarea>
+        <lightning-button label="Submit" variant="brand" onclick={handleSubmit}></lightning-button>
+    </lightning-card>
+</template>

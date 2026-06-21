@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Popular Products by Category">
+        <template if:true={isLoading}>
+            <div class="slds-align_absolute-center slds-p-around_medium">
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </div>
+        </template>
+
+        <template if:false={isLoading}>
+            <template if:true={categoryData.length}>
+                <template for:each={categoryData} for:item="cat">
+                    <div key={cat.category} class="slds-m-around_medium slds-box slds-theme_default">
+                        <h2 class="slds-text-heading_small slds-m-bottom_small">
+                            {cat.category}
+                        </h2>
+                        <ul class="slds-list_dotted">
+                            <template for:each={cat.products} for:item="prodName">
+                                <li key={prodName}>{prodName}</li>
+                            </template>
+                        </ul>
+                    </div>
+                </template>
+            </template>
+            <template if:false={categoryData.length}>
+                <p class="slds-p-around_medium slds-text-color_weak">
+                    No popular products found.
+                </p>
+            </template>
+        </template>
+    </lightning-card>
+</template>

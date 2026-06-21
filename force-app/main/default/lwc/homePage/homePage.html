@@ -1,0 +1,117 @@
+<template>
+
+    <!-- HERO SECTION -->
+    <section class="slds-grid slds-wrap hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="slds-col slds-size_1-of-1 slds-large-size_5-of-12">
+
+            <div class="slds-p-around_x-large">
+
+                <p class="slds-text-title_caps tagline">
+                    Be Your Own Kind Of Beautiful
+                </p>
+
+                <h1 class="slds-text-heading_large hero-title">
+                    REVEAL.<br/>
+                    RADIATE.<br/>
+                    REPEAT.
+                </h1>
+
+                <p class="slds-text-body_regular hero-description">
+                    Clean beauty that enhances your natural glow
+                    with skin-loving ingredients.
+                </p>
+
+                <lightning-button
+                        label="SHOP BESTSELLERS"
+                        variant="brand"
+                        onclick={navigateToProducts}>
+                    </lightning-button>
+                <!-- FEATURES -->
+                <div class="slds-grid slds-wrap slds-m-top_x-large">
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="feature-item">
+
+                            <lightning-icon
+                                icon-name="utility:favorite"
+                                size="small">
+                            </lightning-icon>
+
+                            <div>
+                                <h3 class="slds-text-title_bold">
+                                    CLEAN & SAFE
+                                </h3>
+
+                                <p class="slds-text-body_small">
+                                    For all skin types
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="feature-item">
+
+                            <lightning-icon
+                                icon-name="utility:check"
+                                size="small">
+                            </lightning-icon>
+
+                            <div>
+                                <h3 class="slds-text-title_bold">
+                                    TESTED
+                                </h3>
+
+                                <p class="slds-text-body_small">
+                                    Dermatologically approved
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="feature-item">
+
+                            <lightning-icon
+                                icon-name="utility:like"
+                                size="small">
+                            </lightning-icon>
+
+                            <div>
+                                <h3 class="slds-text-title_bold">
+                                    CRUELTY FREE
+                                </h3>
+
+                                <p class="slds-text-body_small">
+                                    Always ethical
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="slds-col slds-size_1-of-1 slds-large-size_7-of-12">
+
+            <img
+                src={heroImage}
+                class="hero-image"
+                alt="Hero Banner"/>
+
+        </div>
+
+    </section>
+
+
+    
+</template>

@@ -1,0 +1,37 @@
+<template>
+    <div class="wrapper">
+        <h2 class="section-title">Top Picks from Each Category</h2>
+
+        <!-- Loading State -->
+        <template if:true={isLoading}>
+            <div class="loading">Loading products...</div>
+        </template>
+
+        <!-- Error State -->
+        <template if:true={error}>
+            <p class="error">Unable to load products. Try again later.</p>
+        </template>
+
+        <!-- Product Cards Section -->
+        <!-- Rendered only when products data is available -->
+        <template if:true={products}>
+            <div class="cards">
+                <!-- Loop through products array -->
+                <template for:each={products} for:item="prod">
+                    <!-- Individual product card -->
+                     <!-- data-id stores productId for click handling -->
+                    <div key={prod.productId} class="card" data-id={prod.productId} onclick={openProduct}>
+                        <!-- Product image -->
+                        <img src={prod.imageUrl} alt={prod.name} class="product-img"/>
+                        <!-- Product text content -->
+                        <div class="content">
+                            <h3>{prod.name}</h3>
+                            <!-- Product category -->
+                            <p class="category">{prod.category}</p>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </template>
+    </div>
+</template>
