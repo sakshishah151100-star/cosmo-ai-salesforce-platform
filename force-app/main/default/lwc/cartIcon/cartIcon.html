@@ -1,0 +1,22 @@
+<template>
+
+    <div class="cartContainer">
+
+        <lightning-button-icon
+            icon-name="utility:cart"
+            alternative-text="Cart"
+            variant="border-filled"
+            onclick={openCart}>
+        </lightning-button-icon>
+
+        <template if:true={cartCount}>
+
+            <span class="badge">
+                {cartCount}
+            </span>
+
+        </template>
+
+    </div>
+
+</template>

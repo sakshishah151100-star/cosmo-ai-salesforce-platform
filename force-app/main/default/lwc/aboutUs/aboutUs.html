@@ -1,0 +1,247 @@
+<template>
+
+    <!-- HERO SECTION -->
+    <section class="slds-grid slds-wrap hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="slds-col slds-size_1-of-1 slds-large-size_5-of-12">
+
+            <div class="content">
+
+                <p class="tagline">
+                    ABOUT COSMO
+                </p>
+
+                <h1 class="hero-title">
+                    BEAUTY.<br/>
+                    CONFIDENCE.<br/>
+                    SELF CARE.
+                </h1>
+
+                <p class="hero-description">
+                    We believe beauty begins with confidence. Our mission is to
+                    make skincare and cosmetics simple, accessible, and enjoyable
+                    for everyone through thoughtfully curated products that fit
+                    every lifestyle.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="slds-col slds-size_1-of-1 slds-large-size_7-of-12">
+
+            <img
+                src={aboutImage}
+                class="hero-image"
+                alt="About COSMO"/>
+
+        </div>
+
+    </section>
+
+    <!-- OUR STORY -->
+
+    <section class="story-section">
+
+        <div class="story-container">
+
+            <p class="tagline">
+                OUR STORY
+            </p>
+
+            <h2>
+                Inspired by Confidence
+            </h2>
+
+            <p>
+                COSMO was created with a simple vision—to make beauty products
+                easier to discover and enjoyable to experience. Every collection
+                is thoughtfully selected to help customers build routines that
+                celebrate their individuality and natural beauty.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- OUR VALUES -->
+
+    <section class="values-section">
+
+        <p class="tagline">
+            OUR VALUES
+        </p>
+
+        <h2 class="section-heading">
+            What We Believe
+        </h2>
+
+        <div class="slds-grid slds-wrap slds-gutters_large">
+
+            <!-- VALUE 1 -->
+
+            <div class="slds-col slds-size_1-of-1 slds-large-size_4-of-12">
+
+                <div class="value-card">
+
+                    <lightning-icon
+                        icon-name="utility:favorite"
+                        size="small">
+                    </lightning-icon>
+
+                    <h3>
+                        Quality
+                    </h3>
+
+                    <p>
+                        Carefully selected products designed to inspire confidence
+                        every single day.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- VALUE 2 -->
+
+            <div class="slds-col slds-size_1-of-1 slds-large-size_4-of-12">
+
+                <div class="value-card">
+
+                    <lightning-icon
+                        icon-name="utility:check"
+                        size="small">
+                    </lightning-icon>
+
+                    <h3>
+                        Trust
+                    </h3>
+
+                    <p>
+                        Building lasting relationships through honesty, care,
+                        and customer satisfaction.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- VALUE 3 -->
+
+            <div class="slds-col slds-size_1-of-1 slds-large-size_4-of-12">
+
+                <div class="value-card">
+
+                    <lightning-icon
+                        icon-name="utility:like"
+                        size="small">
+                    </lightning-icon>
+
+                    <h3>
+                        Care
+                    </h3>
+
+                    <p>
+                        Beauty is about feeling comfortable, confident,
+                        and celebrating who you are.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WHY CHOOSE COSMO -->
+
+    <section class="choose-section">
+
+        <div class="slds-grid slds-wrap slds-grid_vertical-align-center">
+
+            <!-- IMAGE -->
+
+            <div class="slds-col slds-size_1-of-1 slds-large-size_6-of-12">
+
+                <img
+                    src={aboutImage}
+                    class="choose-image"
+                    alt="Why Choose COSMO"/>
+
+            </div>
+
+            <!-- CONTENT -->
+
+            <div class="slds-col slds-size_1-of-1 slds-large-size_6-of-12">
+
+                <div class="choose-content">
+
+                    <p class="tagline">
+                        WHY CHOOSE COSMO
+                    </p>
+
+                    <h2>
+                        Beauty Designed Around You
+                    </h2>
+
+                    <p>
+                        Every product we offer is chosen with one goal in mind—
+                        helping you feel confident in your own skin through
+                        quality, simplicity, and care.
+                    </p>
+
+                    <ul class="benefit-list">
+
+                        <li>Premium Beauty Products</li>
+
+                        <li>Curated Skincare Collections</li>
+
+                        <li>Trusted Quality</li>
+
+                        <li>Customer-First Experience</li>
+
+                        <li>Beauty for Every Routine</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta-section">
+
+        <div class="cta-container">
+
+            <p class="tagline">
+                START YOUR JOURNEY
+            </p>
+
+            <h2>
+                Be Your Own Kind Of Beautiful
+            </h2>
+
+            <p>
+                Explore thoughtfully selected beauty products designed to help
+                you look and feel your best every day.
+            </p>
+
+            <lightning-button
+                label="SHOP NOW"
+                variant="brand"
+                onclick={navigateToProducts}>
+            </lightning-button>
+
+        </div>
+
+    </section>
+
+</template>
